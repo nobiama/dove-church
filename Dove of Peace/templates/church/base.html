@@ -1,0 +1,111 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Church{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/animations.css' %}">
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+</head>
+
+<body>
+
+<header id="header">
+
+    <div class="container">
+
+        <div class="logo">
+            <a href="{% url 'church:index' %}">
+                Church Logo
+            </a>
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li><a href="{% url 'church:index' %}">Home</a></li>
+                <li><a href="{% url 'church:about' %}">About</a></li>
+                <li><a href="{% url 'church:ministries' %}">Ministries</a></li>
+                <li><a href="{% url 'church:events' %}">Events</a></li>
+                <li><a href="{% url 'church:gallery' %}">Gallery</a></li>
+                <li><a href="{% url 'church:contact' %}">Contact</a></li>
+
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+{% block content %}
+{% block content %}
+{% endblock %}
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div>
+            <h3>Church Name</h3>
+            <p>
+                Replace this text with a brief description of the church.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <a href="{% url 'church:index' %}">Home</a>
+            <br><br>
+
+            <a href="{% url 'church:about' %}">About</a>
+            <br><br>
+
+            <a href="{% url 'church:ministries' %}">Ministries</a>
+            <br><br>
+
+            <a href="{% url 'church:events' %}">Events</a>
+            <br><br>
+
+            <a href="{% url 'church:gallery' %}">Gallery</a>
+            <br><br>
+
+            <a href="{% url 'church:contact' %}">Contact</a>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+
+            <p>Email Address</p>
+            <p>Phone Number</p>
+            <p>Physical Address</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Church Name. All Rights Reserved.
+    </div>
+
+</footer>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>

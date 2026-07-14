@@ -1,0 +1,395 @@
+{% extends "church/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+
+            Welcome
+
+        </span>
+
+        <h1>
+
+            Growing Together <br>
+
+            In Faith & Love
+
+        </h1>
+
+        <p>
+
+            A place where everyone is welcomed,
+
+            lives are transformed,
+
+            and Christ is glorified.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="{% url 'church:contact' %}" class="btn btn-primary">
+                 Plan Your Visit
+            </a>
+
+            <a href="#" class="btn btn-secondary">
+                Watch Online
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-indicator">
+
+        <span></span>
+
+    </div>
+
+</section>
+
+<!-- =========================
+ABOUT
+========================= -->
+
+<section class="about-preview">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+
+                Who We Are
+
+            </h2>
+
+            <p>
+
+                Replace this text with your church's introduction.
+
+                Explain your mission, vision and values.
+
+            </p>
+
+            <a href="{% url 'church:about' %}" class="read-more">
+                Read More →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SERVICE TIMES
+========================= -->
+
+<section class="services">
+
+    <div class="container">
+
+        <h2>
+
+            Service Times
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Sunday Worship
+
+                </h3>
+
+                <p>
+
+                    9:00 AM
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Bible Study
+
+                </h3>
+
+                <p>
+
+                    Wednesday • 6:00 PM
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Prayer Meeting
+
+                </h3>
+
+                <p>
+
+                    Friday • 6:30 PM
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+EVENTS
+========================= -->
+
+<section class="events">
+
+    <div class="container">
+
+        <h2>
+
+            Upcoming Events
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Youth Conference
+
+                </h3>
+
+                <p>
+
+                    Date Here
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Community Outreach
+
+                </h3>
+
+                <p>
+
+                    Date Here
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Sunday Fellowship
+
+                </h3>
+
+                <p>
+
+                    Date Here
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+MINISTRIES
+========================= -->
+
+<section class="ministries">
+
+    <div class="container">
+
+        <h2>
+
+            Our Ministries
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Youth Ministry</h3>
+
+                <p>
+                    Helping young people grow in faith,
+                    leadership and fellowship.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Children's Ministry</h3>
+
+                <p>
+                    Teaching children God's Word
+                    in a safe and joyful environment.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Women's Ministry</h3>
+
+                <p>
+                    Encouraging women to grow spiritually
+                    and serve together.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Men's Ministry</h3>
+
+                <p>
+                    Building godly men through fellowship,
+                    discipleship and service.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Choir</h3>
+
+                <p>
+                    Worshiping through music and leading
+                    the congregation in praise.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Community Outreach</h3>
+
+                <p>
+                    Serving our community with compassion,
+                    love and practical support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+PASTOR
+========================= -->
+
+<section class="pastor">
+
+    <div class="container pastor-grid">
+
+        <div class="pastor-image">
+
+    <img
+        src="{% static 'images/pastor.jpg' %}"
+        alt="Pastor">
+
+        </div>
+        <div class="pastor-message">
+
+            <h2>
+
+                A Message From Our Pastor
+
+            </h2>
+
+            <p>
+
+                Replace this section with a welcome
+                message from the senior pastor.
+
+                Share the church's heart,
+                vision and invitation for new visitors.
+
+            </p>
+
+            <br>
+
+            <a href="{% url 'church:about' %}" class="btn btn-primary">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+BIBLE VERSE
+========================= -->
+
+<section class="verse">
+
+    <div class="container">
+
+        <blockquote>
+
+            "For where two or three gather
+            in my name,
+            there am I with them."
+
+        </blockquote>
+
+        <span>
+
+            Matthew 18:20
+
+        </span>
+
+    </div>
+
+</section>
+
+{% endblock %}

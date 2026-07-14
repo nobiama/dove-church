@@ -1,0 +1,322 @@
+{% extends "church/base.html" %}
+
+{% block title %}events{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+PAGE HERO
+========================= -->
+
+<section class="page-hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+
+            Stay Connected
+
+        </span>
+
+        <h1>
+
+            Upcoming Events
+
+        </h1>
+
+        <p>
+
+            Join us throughout the year for worship services, conferences, outreach programs and fellowship gatherings.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+INTRODUCTION
+========================= -->
+
+<section class="about-preview">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+
+                There's Always Something Happening
+
+            </h2>
+
+            <p>
+
+                Replace this text with a short introduction encouraging visitors and members to participate in upcoming church activities.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+UPCOMING EVENTS
+========================= -->
+
+<section class="events">
+
+    <div class="container">
+
+        <h2>
+
+            Featured Events
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Sunday Worship Service
+
+                </h3>
+
+                <p>
+
+                    Every Sunday • 9:00 AM
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Midweek Bible Study
+
+                </h3>
+
+                <p>
+
+                    Every Wednesday • 6:00 PM
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Prayer Night
+
+                </h3>
+
+                <p>
+
+                    Every Friday • 6:30 PM
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Youth Conference
+
+                </h3>
+
+                <p>
+
+                    Replace with date, venue and event details.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Community Outreach
+
+                </h3>
+
+                <p>
+
+                    Replace with outreach schedule and participation information.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Family Fellowship
+
+                </h3>
+
+                <p>
+
+                    Replace with fellowship information and meeting schedule.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SPECIAL PROGRAMS
+========================= -->
+
+<section class="services">
+
+    <div class="container">
+
+        <h2>
+
+            Annual Programs
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Easter Celebration
+
+                </h3>
+
+                <p>
+
+                    Placeholder description for your Easter program.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Church Anniversary
+
+                </h3>
+
+                <p>
+
+                    Placeholder description celebrating God's faithfulness.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Christmas Service
+
+                </h3>
+
+                <p>
+
+                    Placeholder description for Christmas worship and celebrations.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+INVITATION
+========================= -->
+
+<section class="pastor">
+
+    <div class="container pastor-grid">
+
+        <div class="pastor-image">
+
+    <img
+        src="{% static 'images/events.jpg' %}"
+        alt="Church Event">
+
+        </div>
+        <div class="pastor-message">
+
+            <h2>
+
+                We'd Love To Meet You
+
+            </h2>
+
+            <p>
+
+                Replace this section with an invitation encouraging first-time visitors to attend upcoming services and church events.
+
+            </p>
+
+            <br>
+
+            <a href="{% url 'church:contact' %}" class="btn btn-primary">
+
+                Plan Your Visit
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SCRIPTURE
+========================= -->
+
+<section class="verse">
+
+    <div class="container">
+
+        <blockquote>
+
+            "Let us not give up meeting together... but encourage one another."
+
+        </blockquote>
+
+        <span>
+
+            Hebrews 10:25
+
+        </span>
+
+    </div>
+
+</section>
+
+{% endblock %}

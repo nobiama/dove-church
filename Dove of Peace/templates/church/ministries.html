@@ -1,0 +1,301 @@
+{% extends "church/base.html" %}
+
+{% block title %}ministries{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+PAGE HERO
+========================= -->
+
+<section class="page-hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+
+            Serve With Purpose
+
+        </span>
+
+        <h1>
+
+            Our Ministries
+
+        </h1>
+
+        <p>
+
+            Discover opportunities to grow, serve, worship and build meaningful relationships within our church family.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+INTRODUCTION
+========================= -->
+
+<section class="about-preview">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+
+                A Place For Everyone
+
+            </h2>
+
+            <p>
+
+                Replace this section with a short introduction explaining how every member can become involved through different ministries regardless of age or stage of life.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+MINISTRY LIST
+========================= -->
+
+<section class="ministries">
+
+    <div class="container">
+
+        <h2>
+
+            Ministry Opportunities
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Children's Ministry
+
+                </h3>
+
+                <p>
+
+                    Introduce children to God's Word through engaging lessons, worship and activities.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Youth Ministry
+
+                </h3>
+
+                <p>
+
+                    Helping young people grow spiritually while building friendships rooted in Christ.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Men's Ministry
+
+                </h3>
+
+                <p>
+
+                    Encouraging men through fellowship, discipleship and servant leadership.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Women's Ministry
+
+                </h3>
+
+                <p>
+
+                    Building a community where women encourage one another and grow together in faith.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Worship Team
+
+                </h3>
+
+                <p>
+
+                    Leading the congregation into heartfelt worship through music and praise.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Prayer Ministry
+
+                </h3>
+
+                <p>
+
+                    Standing together in prayer for the church, the community and the nations.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Evangelism
+
+                </h3>
+
+                <p>
+
+                    Sharing the Gospel through outreach programs and community engagement.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Media Team
+
+                </h3>
+
+                <p>
+
+                    Supporting worship services through audio, video, photography and live streaming.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Hospitality
+
+                </h3>
+
+                <p>
+
+                    Welcoming guests with warmth while helping everyone feel at home.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+JOIN A MINISTRY
+========================= -->
+
+<section class="pastor">
+
+    <div class="container pastor-grid">
+
+       <div class="pastor-image">
+
+    <img
+       src="{% static 'images/ministry.jpg' %}"
+        alt="Ministry">
+
+        </div>
+
+        <div class="pastor-message">
+
+            <h2>
+
+                Join A Ministry
+
+            </h2>
+
+            <p>
+
+                Replace this section with information explaining how visitors and members can become involved, discover their gifts and begin serving within the church.
+
+            </p>
+
+            <br>
+
+            <a href="{% url 'church:contact' %}" class="btn btn-primary">
+
+                Volunteer Today
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SCRIPTURE
+========================= -->
+
+<section class="verse">
+
+    <div class="container">
+
+        <blockquote>
+
+            "Each of you should use whatever gift you have received to serve others."
+
+        </blockquote>
+
+        <span>
+
+            1 Peter 4:10
+
+        </span>
+
+    </div>
+
+</section>
+
+{% endblock %}

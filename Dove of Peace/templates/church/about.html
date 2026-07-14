@@ -1,0 +1,275 @@
+{% extends "church/base.html" %}
+
+{% block title %}about{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+PAGE HERO
+========================= -->
+
+<section class="page-hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+
+            About Our Church
+
+        </span>
+
+        <h1>
+
+            Growing Together In Christ
+
+        </h1>
+
+        <p>
+
+            Learn about our story, our mission, our vision and the values that guide our church family.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+OUR STORY
+========================= -->
+
+<section class="about-preview">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>
+
+                Our Story
+
+            </h2>
+
+            <p>
+
+                Replace this section with the history of your church. Share how the ministry began, the people who faithfully served, and how God has continued to lead the church through every season.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+MISSION & VISION
+========================= -->
+
+<section class="services">
+
+    <div class="container">
+
+        <h2>
+
+            Mission & Vision
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    Our Mission
+
+                </h3>
+
+                <p>
+
+                    Replace this text with your church mission statement describing your purpose and calling.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Our Vision
+
+                </h3>
+
+                <p>
+
+                    Replace this text with your church vision describing where God is leading the ministry.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Our Values
+
+                </h3>
+
+                <p>
+
+                    Describe the biblical values that shape your worship, discipleship, service and community.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+WHAT WE BELIEVE
+========================= -->
+
+<section class="events">
+
+    <div class="container">
+
+        <h2>
+
+            What We Believe
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+
+                    The Bible
+
+                </h3>
+
+                <p>
+
+                    Placeholder text describing your statement of faith regarding Scripture.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Jesus Christ
+
+                </h3>
+
+                <p>
+
+                    Placeholder text describing your beliefs about Jesus Christ and salvation.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    The Church
+
+                </h3>
+
+                <p>
+
+                    Placeholder text explaining the purpose and mission of the Church.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+LEADERSHIP
+========================= -->
+
+<section class="pastor">
+
+    <div class="container pastor-grid">
+
+       <div class="pastor-image">
+
+    <img
+        src="{% static 'images/leadership.jpg' %}"
+        alt="Leadership">
+
+        </div>
+
+        <div class="pastor-message">
+
+            <h2>
+
+                Meet Our Leadership
+
+            </h2>
+
+            <p>
+
+                Replace this section with information about your senior pastor and leadership team. Share their heart for ministry and commitment to serving the church family.
+
+            </p>
+
+            <br>
+
+            <a href="{% url 'church:contact' %}" class="btn btn-primary">
+
+                Get In Touch
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SCRIPTURE
+========================= -->
+
+<section class="verse">
+
+    <div class="container">
+
+        <blockquote>
+
+            "Therefore go and make disciples of all nations..."
+
+        </blockquote>
+
+        <span>
+
+            Matthew 28:19
+
+        </span>
+
+    </div>
+
+</section>
+
+{% endblock %}

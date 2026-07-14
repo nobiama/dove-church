@@ -1,0 +1,254 @@
+/* ===================================================
+   CHURCH WEBSITE v1.0
+   responsive.css
+=================================================== */
+
+
+/* ===========================
+   LARGE TABLETS
+=========================== */
+
+@media (max-width:992px){
+
+    .hero h1{
+
+        font-size:56px;
+
+    }
+
+    .hero p{
+
+        font-size:20px;
+
+    }
+
+    .pastor-grid{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+    .pastor-message h2{
+
+        text-align:center;
+
+    }
+
+}
+
+
+/* ===========================
+   TABLETS
+=========================== */
+
+@media (max-width:768px){
+
+    header .container{
+
+        padding:16px 0;
+
+    }
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .hamburger{
+
+        display:flex;
+
+    }
+
+    .mobile-menu{
+
+    display:flex;
+
+    }
+
+    .hero{
+
+        padding:0 20px;
+
+        background-attachment:scroll;
+
+    }
+
+    .hero h1{
+
+        font-size:46px;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+    section{
+
+        padding:80px 0;
+
+    }
+
+    section h2{
+
+        font-size:34px;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+}
+
+
+/* ===========================
+   PHONES
+=========================== */
+
+@media (max-width:576px){
+
+    .logo a{
+
+        font-size:24px;
+
+    }
+
+    .hero-tag{
+
+        font-size:14px;
+
+    }
+
+    .hero h1{
+
+        font-size:36px;
+
+        line-height:1.25;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .btn{
+
+        display:block;
+
+        width:220px;
+
+        margin:15px auto;
+
+        text-align:center;
+
+    }
+
+    section h2{
+
+        font-size:30px;
+
+    }
+
+    .verse blockquote{
+
+        font-size:22px;
+
+    }
+
+    .pastor-image{
+
+        height:300px;
+
+    }
+
+}
+/* ===================================================
+   INNER PAGE HERO
+   (Church Website v1.1)
+=================================================== */
+
+@media (max-width:768px){
+
+    .page-hero{
+
+        height:42vh;
+
+        min-height:300px;
+
+        background-attachment:scroll;
+
+    }
+
+    .page-hero h1{
+
+        font-size:42px;
+
+    }
+
+    .page-hero p{
+
+        font-size:18px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .page-hero h1{
+
+        font-size:34px;
+
+    }
+
+    .page-hero p{
+
+        font-size:16px;
+
+    }
+
+}
+/* ===================================================
+   GALLERY GRID
+=================================================== */
+
+@media (max-width:576px){
+
+    .gallery-image{
+
+        height:220px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
